@@ -1,0 +1,107 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    align-items: center;
+    text-align: center;
+}
+
+
+header{
+    background-color: #A1887F;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+header h1{
+    margin-bottom: 15px;
+}
+
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+
+nav a:hover{
+    color: white;
+}
+
+
+.login-form{
+    width: 350px;
+    background-color: white;
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+/
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+
+label{
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+
+input{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+
+button{
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #A1887F;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+button:hover{
+    background-color: black;
+}
+div{
+    margin-top:40px;
+    padding:20px;
+}
+div p{
+    font-size:20px;
+    margin:20px;
+    color:black;
+}
+
+
+footer{
+    margin-top:40px;
+    background-color:#A1887F;
+    color:white;
+    padding:15px;
+    font-size:16px;
+}
